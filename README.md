@@ -1,0 +1,2 @@
+# UART-controlled-Token-Display-System-using-LoRa-and-STM32-microcontrollers
+STM32-based wireless token system using SX1278 LoRa module for long-range UART communication in Arduino IDE. Received tokens are displayed on an 8-digit 7-segment display driven by MAX7219 via SPI. A custom PCB integrates all components, enabling compact, reliable, real-time token authentication for queue management and secure identification.
